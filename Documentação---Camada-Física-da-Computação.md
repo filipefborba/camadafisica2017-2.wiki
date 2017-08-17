@@ -10,3 +10,5 @@ O funcionamento do programa é simples. O arquivo `aplicacao.py` deve ser inicia
 
 * Client: seleciona um arquivo e transmite-o para o Server.
 * Server: fica sempre pronto para receber um arquivo.
+
+![Diagrama1](http://imgur.com/a/gJdC2)
