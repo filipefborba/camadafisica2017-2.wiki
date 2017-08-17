@@ -11,4 +11,13 @@ O funcionamento do programa é simples. O arquivo `aplicacao.py` deve ser inicia
 * Client: seleciona um arquivo e transmite-o para o Server.
 * Server: fica sempre pronto para receber um arquivo.
 
-![Diagrama1](http://imgur.com/a/gJdC2)
+O diagrama a seguir, exemplifica essa relação:  
+ 
+![Imgur](http://i.imgur.com/Bd5pbHv.png)  
+
+Essa dinâmica pode ser resumida em 4 camadas principais de funções: Aplicação (Client e Server), Enlace (Enlace, EnlaceRx, EnlaceTx), Física e Meio. 
+* A camada Aplicação é aquela que contém o Client e o Server, os quais controlam a programação e são a saída e a entrada do arquivo, respectivamente. 
+* A camada Enlace é responsável por tornar o canal de comunicação entre o Client e o Server confiável, sendo que o EnlaceRx é para o recebimento e o EnlaceTx é para a transmissão dos arquivos. 
+* A camada Física é responsável por serializar e desserializar os dados, enquanto que o Meio pode ser visualizado como um fio que conecta a camada Física do Client com a do Server.  
+
+![Imgur](http://i.imgur.com/KGbC4er.png?1)
