@@ -9,6 +9,13 @@ A utilização de um protocolo é benéfica, pois:
 
 O controle desse pacote é feito através de um cabeçalho (HEAD) e um "fim de pacote" (EOF). Esse controle deve ser igual para os dois papéis, a fim de que haja a comunicação. Esse cabeçalho pode possuir informações importantes, como o tamanho total do arquivo, o tipo de arquivo, um contador para incrementar a cada pacote enviado, entre outras informações relativamente relevantes.
 
+![Imgur](http://i.imgur.com/j4LqFLv.png)
+
+No HEAD, temos:
+* Constante Fixa (Int8ub)
+* Tamanho do Arquivo (Int16ub)
+* Tipo do Arquivo (Array)
+
 Definida a quantiade de bytes reservada para o controle de pacote, podemos calcular o *protocol overhead*, expressa por:
 *Overhead = Tamanho Total/Tamanho Payload*
 
