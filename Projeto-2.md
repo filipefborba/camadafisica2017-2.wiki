@@ -18,5 +18,6 @@ No HEAD, temos:
 
 Definida a quantiade de bytes reservada para o controle de pacote, podemos calcular o *protocol overhead*, expressa por:
 *Overhead = Tamanho Total/Tamanho Payload*
+O Overhead desse protocolo é, então, 100,028%.
 
 Throughput é a definião de quão rápido um dado pode ser enviado numa rede, levando em consideração a taxa de envio (baudrate), o overhead de encapsulamento e de serialização. O Baudrate é a taxa em bits por segundo (bps) com a qual uma rede consegue trasmitir bits. A dos arduínos em questão é de 115200 bps.
